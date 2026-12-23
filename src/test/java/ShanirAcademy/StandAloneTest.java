@@ -33,6 +33,7 @@ public class StandAloneTest {
 		
 		
 //		Adding new Steps
+//		Add few more steps to the exixsting code
 		
 //		List<WebElement> pp = driver.findElements(By.cssSelector(".mb-3"));
 //		WebElement a =pp.stream().filter(p-> p.findElement(By.cssSelector(".card-body div div[class='text-muted']")).getText().equalsIgnoreCase("$ 11500")).findFirst().orElse(null);
