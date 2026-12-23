@@ -60,5 +60,11 @@ public class StandAloneTest {
 	{
 		System.out.println("Three");
 	}
+	
+	@Test
+	public void elementGitStuff()
+	{
+		System.out.println("From GitStuff");
+	}
 
 }
