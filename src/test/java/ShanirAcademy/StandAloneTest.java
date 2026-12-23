@@ -3,6 +3,7 @@ package ShanirAcademy;
 import java.time.Duration;
 import java.util.List;
 
+import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -32,12 +33,32 @@ public class StandAloneTest {
 		prod.findElement(By.cssSelector(".card-body button:last-of-type")).click();
 		
 		
+		
+		
 //		Adding new Steps
 //		Add few more steps to the exixsting code
 		
 //		List<WebElement> pp = driver.findElements(By.cssSelector(".mb-3"));
 //		WebElement a =pp.stream().filter(p-> p.findElement(By.cssSelector(".card-body div div[class='text-muted']")).getText().equalsIgnoreCase("$ 11500")).findFirst().orElse(null);
 //		System.out.println(a);
+	}
+	
+	@Test
+	public void elementOne()
+	{
+		System.out.println("one");
+	}
+	
+	@Test
+	public void elementTwo()
+	{
+		System.out.println("Two");
+	}
+	
+	@Test
+	public void elementThree()
+	{
+		System.out.println("Three");
 	}
 
 }
