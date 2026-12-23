@@ -32,7 +32,7 @@ public class StandAloneTest {
 		prod.findElement(By.cssSelector(".card-body button:last-of-type")).click();
 		
 		
-		
+//		Adding new Steps
 		
 //		List<WebElement> pp = driver.findElements(By.cssSelector(".mb-3"));
 //		WebElement a =pp.stream().filter(p-> p.findElement(By.cssSelector(".card-body div div[class='text-muted']")).getText().equalsIgnoreCase("$ 11500")).findFirst().orElse(null);
